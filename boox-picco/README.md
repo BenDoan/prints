@@ -1,5 +1,24 @@
 # BOOX Picco pocket shields
 
+## Open rail v19 · tapered springs and Asanoha edge fade
+
+[Open rail v19](picco_open_v19.scad) keeps the v18 grip pad positions,
+thumb scoop, switch channels and 20 mm power opening. The new slot shape
+widens each spring base toward the anchor. The rail lips and the inside
+edge of the channel sill are rounded. The closed end has a 1.65 mm bevel
+and a recessed version mark beside the thumb scoop.
+
+The plate tapers from 3 mm around the perimeter to 2.6 mm at the center.
+That gives a nominal 1.2 mm central screen gap when the bezel is seated.
+The Asanoha grooves are shallower near the edges, with the outer stars
+aligned to the spring slots. At least 2.17 mm of material remains beneath
+the grooves. The thinner center may flex more than v18.
+
+Print in PLA at 100%, textured side down, with supports off. Try a
+0.20 mm first layer followed by 0.14 mm layers with a 0.4 mm nozzle.
+Use the two-pass export below with `picco_open_v19.scad` in the wrapper.
+Set `texture_depth=0` only in the first pass and restore 0.43 for the second.
+
 ## Open rail v18 · Asanoha
 
 [Open rail v18](picco_open_v18.scad) repeats Asanoha (swatch 09) across the
