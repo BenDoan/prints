@@ -4,6 +4,29 @@ The original pocket shields led to a reversible sleeve in v2. From v4
 onward, this history follows the open-rail sleeve. Version numbers include
 prototypes. Links point to the case sources available in this directory.
 
+## v22 — Left USB-C notch
+
+- Mirrored the single notch and thumb scoop from v21-01. The opening
+  aligns with the port 15.9 mm left of center when the reader is screen
+  down. The right rim stays intact, so charging is limited to screen-down
+  carry. The rails, bezel springs and Asanoha back are unchanged.
+- The [v22 source](picco_open_v22.scad) previews a straight 14 × 8 mm
+  plug housing. It cleared the modeled case with 0.5 mm of extra space
+  on each side after accounting for reader play. The vertical port
+  position is estimated. Physical fit remains untested.
+
+## v21 — Five USB-C openings (local prototypes)
+
+- Adapted the v20 closed end to a socket approximately 15.9 mm right of
+  center with the screen up. Kept the rails, lower grips and bezel springs.
+  Moved the recessed version and variant number to the inside of the plate.
+- Compared a single right notch (1), twin pockets (2), a low thumb saddle
+  (3), two slots cut through the plate (4) and a wide scoop (5). Designs
+  2–5 allow charging in either orientation.
+- A straight 14 × 8 mm plug housing cleared all intended openings in CAD.
+  Design 4 also cleared a 14 × 10 mm housing. The vertical socket position
+  is estimated and physical fit still needs a test print.
+
 ## v20 — Anti-rattle bezel pads (local prototype)
 
 - Added two flexible pads under the bezel, one along each rail. Each pad
