@@ -1,5 +1,28 @@
 # BOOX Picco pocket shields
 
+## Open rail v22 · left USB-C notch
+
+[Open rail v22](picco_open_v22.scad) lets you charge the Picco with the
+screen facing the protective plate. Slide the reader in bottom first,
+then connect the cable on the left. Unplug before sliding the reader
+out. The right rim covers the port when the screen faces out.
+
+The assembly preview shows a straight 14 × 8 mm plug housing. The port
+height is estimated. Check the fit gently before pushing the plug home.
+Set `reading = true` to preview the other orientation.
+
+Print at 100% in PLA with the Asanoha texture on the bed and supports
+off. Check that the two 8 mm bezel springs can flex freely. Select
+`part = "open"` or `part = "print_layout"` for the same one-piece case.
+
+For the tested export, work in a temporary directory outside the repo.
+Use OpenSCAD with CGAL to export `blank()` and `version_cut()` separately
+as binary STLs. In a temporary copy of the source, replace the two calls
+inside `sleeve()` with imports of those STLs, leaving the notch and
+texture cuts in place. Export the final case with the Manifold backend.
+
+See the [changelog](CHANGELOG.md) for earlier designs and fit changes.
+
 ## Open rail v19 · tapered springs and Asanoha edge fade
 
 [Open rail v19](picco_open_v19.scad) keeps the v18 grip pad positions,
