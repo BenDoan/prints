@@ -8,7 +8,8 @@
 - Default individual parts and print layouts to the intended printing orientation, with each part resting on Z=0.
 - Preserve existing dimensions and functionality unless the requested revision explicitly changes them.
 - Define adjustable dimensions as named parameters at the top of each file. Use millimeters and derive related dimensions from those parameters.
-- Start each part at version 1 and increment its version with each design revision. Whenever possible, emboss the version number on the part where it will be legible without interfering with fit or function.
+- Start each part at version 1 and increment its version with each design revision.
+- Inset the version number whenever possible. If an inset is impractical, emboss it instead. Prefer an interior surface for either type of mark. Keep the number legible and clear of mating surfaces so it preserves fit, strength and function.
 - Maintain a changelog for each model in its project directory. Include an entry for every version number, starting with v1. Describe the initial design in v1 and summarize what changed from the previous version in each later entry. Update the changelog with every revision.
 
 ## Render and verify

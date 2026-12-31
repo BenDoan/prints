@@ -20,6 +20,8 @@ description: Use when designing, revising, checking, or exporting 3D-printable O
 
 ## Deliver
 
-Start at `v1` and increment once per delivered revision. Keep earlier versions. Use the same version in all filenames. Mark a non-mating surface discreetly when practical.
+Start at `v1` and increment once per delivered revision. Keep earlier versions. Use the same version in all filenames.
+
+Inset the version number whenever possible. If an inset is impractical, emboss it instead. Prefer an interior surface for either type of mark. Keep the number legible and clear of mating surfaces so it preserves fit, strength and function.
 
 Provide the editable source, part and layout STLs, and preview images. Briefly report critical measurements, assumptions and any checks you could not run.
