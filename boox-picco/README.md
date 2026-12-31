@@ -1,5 +1,36 @@
 # BOOX Picco pocket shields
 
+## Open rail v18 · Asanoha
+
+[Open rail v18](picco_open_v18.scad) repeats Asanoha (swatch 09) across the
+back with stars spaced 11.6 mm apart. The 45° grooves are 0.43 mm
+deep along the lattice and 0.39 mm deep along the shorter spokes, leaving
+at least 2.57 mm of the plate. The grooves stop before the bevel and
+spring slots.
+
+The v18 mark is recessed 0.4 mm into the bottom stop. Removing the
+raised lettering brings the overall length to 108.58 mm. The reader
+pocket, grips, control channels and 20 mm power opening match v16.
+
+Print in PLA at 100% with the texture against the bed and supports off.
+With a 0.4 mm nozzle, try a 0.20 mm first layer and 0.14 mm layers above.
+
+For a fresh STL, use two OpenSCAD passes in a temporary directory outside
+the repository. Single-pass STL exports can collapse narrow triangles at
+the rail transitions or groove intersections. First render the case with
+CGAL, `part="open"` and `texture_depth=0`, saving it as `smooth.stl`.
+Then use the default texture settings and the Manifold backend to render
+the following wrapper beside that STL and a copy of the source.
+
+```scad
+use <picco_open_v18.scad>
+$fn = 64;
+difference() {
+    import("smooth.stl");
+    texture();
+}
+```
+
 ## Open rail v16 · Windfield
 
 [Open rail v16](picco_open_v16.scad) leaves the top 20 mm of the seated
